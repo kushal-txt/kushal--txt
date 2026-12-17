@@ -10,6 +10,8 @@ CSE student at Sambhram Institute of Technology, Bengaluru (VTU, 2025 scheme). I
 - INIT CTF (Hackers In India, Nov 2026): 59th of 244 teams, 3,850 points, with team Sudo Society
 - Red Team Academy CTF (Oct 2026): competed with my classmates
 
+**TryHackMe:** active with hands-on labs and challenges. [Profile](https://tryhackme.com/p/kushal.txt)
+
 **Skills:** Nmap, Burp Suite, Wireshark, Metasploit (basics), Kali Linux, web app security (XSS, input sanitization), Python, C, Git, prompt engineering, AI-assisted development with agents
 
 ## Writeups
