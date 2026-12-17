@@ -12,6 +12,10 @@ CSE student at Sambhram Institute of Technology, Bengaluru (VTU, 2025 scheme). I
 
 **Skills:** Nmap, Burp Suite, Wireshark, Metasploit (basics), Kali Linux, web app security (XSS, input sanitization), Python, C, Git, prompt engineering, AI-assisted development with agents
 
+## Writeups
+
+CTF writeups: [kushal-txt/writeups](https://github.com/kushal-txt/writeups)
+
 ## Projects
 
 **[Bio Tap](https://github.com/kushal-txt/biotap)** is an NFC emergency medical tag with a 3-tier data model: plaintext triage data on the tag, an encrypted break-glass tier for responders, and a zero-knowledge vault for full records. It's a Next.js PWA, presented as a hackathon pitch with a [live demo](https://biotap-ostw.onrender.com/). NTAG 424 DNA (SUN) authentication against cloning and replay is planned.
